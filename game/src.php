@@ -41,5 +41,5 @@ Game maybe played, if you are constrained by situation. Like you have to prove o
 <?php h("Conculsion")?>
 <p>
 I played GTA not for missions or challenges, i played it for riding cars, bikes and helicopters.<br />
-Think about it. why played a game?<br />
+Think about it. why you played a game?<br />
 </p>
